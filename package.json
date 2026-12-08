@@ -1,0 +1,17 @@
+{
+  "name": "mau-binh-co-tuong-pro",
+  "version": "2.1.1",
+  "description": "Mau Binh & Co Tuong Pro Android App",
+  "main": "index.html",
+  "scripts": {
+    "copy-web": "node -e \"const fs=require('fs'); fs.mkdirSync('www',{recursive:true}); ['index.html','manifest.json','sw.js','icon-192.png','icon-512.png'].forEach(f=>{if(fs.existsSync(f)) fs.copyFileSync(f,'www/'+f);});\"",
+    "build": "npm run copy-web"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

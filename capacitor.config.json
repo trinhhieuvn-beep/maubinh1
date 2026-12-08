@@ -1,0 +1,9 @@
+{
+  "appId": "com.maubinh.cotuong.pro",
+  "appName": "Mậu Binh & Cờ Tướng Pro",
+  "webDir": "www",
+  "backgroundColor": "#090d16",
+  "server": {
+    "androidScheme": "https"
+  }
+}
